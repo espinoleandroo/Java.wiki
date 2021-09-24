@@ -8,6 +8,8 @@
 ## Funciones lambda
 ## Inmutabilidad
 
+***
+
 # Functional Programming en Java
 ## Predicate
 ## Consumer
@@ -21,6 +23,9 @@
 ## Chaining
 ## Composición de funciones
 
+
+***
+
 # Optional y Streams: Datos mas interesantes
 ## Optional
 ## Stream
@@ -31,4 +36,8 @@
 ## Operaciones Terminales
 ## Operaciones Intermedias
 ## Collectors
+
+***
+
+
 
